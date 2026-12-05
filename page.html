@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1024px; height: 1024px; font-family: Georgia, 'Times New Roman', serif; background: #f7f3ea; color: #141414; overflow: hidden; }
+  .page { width: 1024px; height: 1024px; padding: 20px 34px 18px; }
+  .topline { display: flex; justify-content: space-between; font-family: Arial, Helvetica, sans-serif; font-size: 15px; letter-spacing: 2.5px; text-transform: uppercase; color: #7a6a4f; border-bottom: 2px solid #141414; padding-bottom: 8px; }
+  .masthead { text-align: center; padding: 8px 0 7px; border-bottom: 5px double #141414; }
+  .masthead .kicker { font-family: Arial, Helvetica, sans-serif; font-size: 16px; letter-spacing: 6px; text-transform: uppercase; color: #a31621; font-weight: bold; }
+  .masthead h1 { font-size: 54px; line-height: 1.02; letter-spacing: 1px; margin: 4px 0; }
+  .masthead .date { font-family: Arial, Helvetica, sans-serif; font-size: 19px; letter-spacing: 2px; text-transform: uppercase; white-space: nowrap; }
+  .lead { display: flex; gap: 22px; margin-top: 12px; }
+  .lead .art { width: 600px; height: 300px; display: block; border: 1px solid #141414; }
+  .lead-text { flex: 1; }
+  .tag { font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; color: #fff; background: #a31621; display: inline-block; padding: 4px 8px; margin-bottom: 8px; }
+  .tag.blue { background: #1d4e89; }
+  .lead-text h2 { font-size: 36px; line-height: 1.05; }
+  .lead-text p { font-size: 18px; line-height: 1.35; margin-top: 10px; color: #333; }
+  .rule { border-top: 2px solid #141414; margin: 10px 0 9px; }
+  .row2 { display: flex; gap: 22px; }
+  .story { flex: 1; }
+  .story h3 { font-size: 23px; line-height: 1.12; margin: 6px 0; }
+  .story p { font-family: Arial, Helvetica, sans-serif; font-size: 16.5px; line-height: 1.4; color: #333; }
+  .row3 { display: flex; gap: 22px; margin-top: 10px; border-top: 2px solid #141414; padding-top: 10px; }
+  .story3 { flex: 1; }
+  .story3 h4 { font-size: 19px; line-height: 1.15; margin: 5px 0; }
+  .story3 p { font-family: Arial, Helvetica, sans-serif; font-size: 14.5px; line-height: 1.4; color: #333; }
+  .footer { margin-top: 10px; border-top: 5px double #141414; padding-top: 9px; font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.45; }
+  .footer b { color: #a31621; }
+  .credit { margin-top: 8px; font-family: Arial, Helvetica, sans-serif; font-size: 12.5px; color: #777; text-align: center; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topline"><span>The world in one picture</span><span>5 December 2026</span><span>One day &middot; One page</span></div>
+  <div class="masthead">
+    <div class="kicker">The day&rsquo;s world news</div>
+    <h1>SATURDAY 5 DECEMBER 2026</h1>
+    <div class="date">Bitcoin below $50,000 &middot; Missiles hit Kyiv &middot; Beirut grenade attack</div>
+  </div>
+
+  <div class="lead">
+    <svg class="art" viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A gold coin falling as a red chart line drops">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#101c33"/><stop offset="1" stop-color="#1d3a5f"/>
+        </linearGradient>
+        <radialGradient id="coin" cx="0.35" cy="0.3" r="0.9">
+          <stop offset="0" stop-color="#ffe08a"/><stop offset="0.55" stop-color="#f2a71b"/><stop offset="1" stop-color="#c47f06"/>
+        </radialGradient>
+        <linearGradient id="chart" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#ff5a5a"/><stop offset="1" stop-color="#d21f1f"/>
+        </linearGradient>
+      </defs>
+      <rect width="600" height="300" fill="url(#sky)"/>
+      <g stroke="#2a4a73" stroke-width="1">
+        <line x1="0" y1="60" x2="600" y2="60"/><line x1="0" y1="120" x2="600" y2="120"/>
+        <line x1="0" y1="180" x2="600" y2="180"/><line x1="0" y1="240" x2="600" y2="240"/>
+      </g>
+      <g>
+        <rect x="52" y="96" width="26" height="58" fill="#3f9e57"/>
+        <rect x="96" y="82" width="26" height="66" fill="#3f9e57"/>
+        <rect x="140" y="108" width="26" height="52" fill="#3f9e57"/>
+        <rect x="184" y="128" width="26" height="66" fill="#e5484d"/>
+        <rect x="228" y="150" width="26" height="62" fill="#e5484d"/>
+        <rect x="272" y="176" width="26" height="58" fill="#e5484d"/>
+        <rect x="316" y="196" width="26" height="56" fill="#e5484d"/>
+        <rect x="360" y="212" width="26" height="54" fill="#e5484d"/>
+      </g>
+      <polyline points="20,70 90,60 160,95 230,140 310,180 400,215 520,255 580,272" fill="none" stroke="url(#chart)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <g transform="rotate(-18 430 150)">
+        <circle cx="430" cy="150" r="72" fill="url(#coin)" stroke="#8a5c00" stroke-width="4"/>
+        <circle cx="430" cy="150" r="58" fill="none" stroke="#d98e04" stroke-width="3"/>
+        <text x="430" y="178" font-family="Georgia, serif" font-size="84" font-weight="bold" fill="#fff" text-anchor="middle">B</text>
+        <line x1="408" y1="92" x2="408" y2="208" stroke="#fff" stroke-width="7"/>
+        <line x1="424" y1="92" x2="424" y2="208" stroke="#fff" stroke-width="7"/>
+      </g>
+      <g transform="rotate(24 150 240)">
+        <circle cx="150" cy="240" r="34" fill="url(#coin)" stroke="#8a5c00" stroke-width="3"/>
+        <text x="150" y="253" font-family="Georgia, serif" font-size="40" font-weight="bold" fill="#fff" text-anchor="middle">B</text>
+      </g>
+      <g transform="rotate(-30 540 80)">
+        <circle cx="540" cy="80" r="26" fill="url(#coin)" stroke="#8a5c00" stroke-width="3"/>
+        <text x="540" y="90" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">B</text>
+      </g>
+    </svg>
+    <div class="lead-text">
+      <span class="tag">Lead &middot; Markets</span>
+      <h2>Bitcoin slides below $50,000</h2>
+      <p>The world&rsquo;s largest cryptocurrency fell below $50,000 for the first time since 2024, sliding to about $48,900 as a week of heavy selling wiped out more than 60% of its value from October&rsquo;s peak near $126,000.</p>
+      <p>The rout followed warnings that artificial intelligence could one day break the cryptography behind digital assets, and sent a crypto fear gauge to its lowest reading on record.</p>
+    </div>
+  </div>
+
+  <div class="rule"></div>
+  <div class="row2">
+    <div class="story">
+      <span class="tag blue">Europe</span>
+      <h3>Missiles strike Kyiv &mdash; 25 killed</h3>
+      <p>Russian ballistic missiles struck the Ukrainian capital on Friday evening, killing 25 people, officials said, in the latest strikes on the city as winter sets in.</p>
+    </div>
+    <div class="story">
+      <span class="tag blue">Middle East</span>
+      <h3>Grenade wounds three soldiers in Beirut</h3>
+      <p>A grenade and gunfire wounded three Lebanese soldiers patrolling near a Hezbollah protest by Beirut&rsquo;s airport, as the army moves to disarm the group and protesters block roads across the capital.</p>
+    </div>
+  </div>
+
+  <div class="row3">
+    <div class="story3">
+      <span class="tag">Sport</span>
+      <h4>Chess title race stays open</h4>
+      <p>Gukesh and Sindarov drew Game 9 of the World Chess Championship in 41 moves; the Uzbek challenger keeps a two-point lead.</p>
+    </div>
+    <div class="story3">
+      <span class="tag">Economy</span>
+      <h4>India lifts rates to 6%</h4>
+      <p>India&rsquo;s central bank raised its repo rate by half a point to 6%, a bigger move than markets expected, as inflation topped its 6% ceiling.</p>
+    </div>
+    <div class="story3">
+      <span class="tag">United States</span>
+      <h4>Bolton jailed for six months</h4>
+      <p>Ex-Trump adviser John Bolton was sentenced to six months in prison for mishandling classified material; prosecutors had sought five years.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <b>Also today:</b> Norway declines to reappoint the Nobel Peace Prize committee chair &mdash; a first in the prize&rsquo;s 125-year history &middot; Winter rains flood displacement camps in Gaza &middot; India&rsquo;s parliament clears the women&rsquo;s quota bill &middot; A cheetah gives birth to four cubs at Kuno
+  </div>
+  <div class="credit">Events that happened or were first reported on Saturday 5 December 2026 &middot; Illustration: a falling coin, drawn for this page</div>
+</div>
+</body>
+</html>
